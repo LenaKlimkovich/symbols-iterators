@@ -1,0 +1,1 @@
+import Team from "./js/basic";
